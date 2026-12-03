@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/a-h/parse v0.0.42
 	github.com/a-h/templ v0.3.1118
-	github.com/alecthomas/chroma/v3 v3.0.0-alpha.7
+	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/evanw/esbuild v0.28.2
 	github.com/romshark/morpheus v0.7.0
 	github.com/stretchr/testify v1.12.1
