@@ -100,7 +100,7 @@ func writeCode(w io.Writer, b *ast.CodeBlock, source []byte) error {
 	if lexer := lexers.Get(lang); lexer == nil {
 		_, _ = io.WriteString(w, html.EscapeString(code))
 	} else {
-		tokens, err := chroma.Coalesce(lexer).Tokenise(nil, code)
+		tokens, err := chroma.Coalesce(lexer).Tokenise(code)
 		if err != nil {
 			return err
 		}
