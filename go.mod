@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/a-h/parse v0.0.42
 	github.com/a-h/templ v0.3.1118
-	github.com/alecthomas/chroma/v3 v3.1.0
+	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/evanw/esbuild v0.28.2
 	github.com/romshark/morpheus v0.9.0
 	github.com/stretchr/testify v1.12.1
@@ -13,8 +13,8 @@ require (
 	github.com/yuin/goldmark-emoji v1.0.6
 	github.com/yuin/goldmark/v2 v2.1.17
 	go.yaml.in/yaml/v3 v3.0.6
-	golang.org/x/mod v0.43.0
-	golang.org/x/net v0.64.0
+	golang.org/x/mod v0.44.0
+	golang.org/x/net v0.65.0
 )
 
 require (
