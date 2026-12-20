@@ -1,8 +1,8 @@
 module github.com/romshark/docpages/example/cli/docs
 
 go 1.27.5
-	
-require(
+
+require (
 	github.com/a-h/templ v0.3.1118
 	github.com/romshark/docpages v0.0.0-00010101000000-000000000000
 )
@@ -12,7 +12,7 @@ require (
 	github.com/alecthomas/chroma/v3 v3.1.0 // indirect
 	github.com/dlclark/regexp2/v2 v2.14.0 // indirect
 	github.com/evanw/esbuild v0.28.2 // indirect
-	github.com/romshark/morpheus v0.9.0 // indirect
+	github.com/romshark/morpheus v0.11.0 // indirect
 	github.com/tdewolff/parse/v2 v2.25.0 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	github.com/yuin/goldmark/v2 v2.1.17 // indirect
