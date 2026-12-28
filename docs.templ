@@ -475,7 +475,11 @@ templ VersionSelect(p Page) {
 			Size:              neo.Set("sm"),
 			AriaLabel:         neo.Set("Documentation version"),
 			PopoverFitContent: neo.Set(true),
-		}, templ.Attributes{"class": "version-select"}) {
+		}, templ.Attributes{
+			"class": "version-select",
+			// Otherwise history back restores the chosen version on a page of another.
+			"autocomplete": "off",
+		}) {
 			for _, l := range p.Versions {
 				@neo.OptionAttrs(neo.OptionOpts{Value: neo.Set(l.Version)},
 					templ.Attributes{

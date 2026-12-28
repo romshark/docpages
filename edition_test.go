@@ -2,6 +2,7 @@ package docpages
 
 import (
 	"fmt"
+	"regexp"
 	"runtime/debug"
 	"strings"
 	"testing"
@@ -152,6 +153,18 @@ func TestEditionPages(t *testing.T) {
 	require.Less(t,
 		strings.Index(html, option("v1.1")),
 		strings.Index(html, option("main")))
+}
+
+// TestVersionMenuNotRestored tests that the version menu opts out of the form
+// restore on history back, which would name a version other than the page's.
+func TestVersionMenuNotRestored(t *testing.T) {
+	fsys, tags := withReleases("v1.1", "v1.1.0", "v1.2.0")
+	releases, err := read(fsys, "docs", noRemote, tags, false)
+	require.NoError(t, err)
+	html := editionPageHTML(t, releases, "main", "guides/events")
+	tag := regexp.MustCompile(`<neo-select [^>]*class="version-select"[^>]*>`).
+		FindString(html)
+	require.Contains(t, tag, `autocomplete="off"`)
 }
 
 // TestReleaseLinks checks links to release pages, tag URLs for outside files,
